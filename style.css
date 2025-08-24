@@ -1,0 +1,171 @@
+.sticky-banner {
+  position: sticky;
+  top: 0;
+  z-index: 50; /* stays above content */
+  backdrop-filter: blur(10px);
+  background: rgba(17, 24, 39, 0.13); /* semi-transparent dark */
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  transition: all 0.3s ease-in-out;
+}
+.sticky-banner.stuck {
+  background: rgba(55, 55, 56, 0.95); /* darker when stuck */
+  box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+}
+
+
+
+.carousel {
+    width: 100%;
+    
+  display: flex;       
+  overflow-x: auto;       
+  overflow-y: hidden;     
+  gap: 1rem;              
+  scroll-behavior: smooth;
+  anchor-name: --carousel;
+}
+
+.carousel::-webkit-scrollbar {
+  display: none;/* slim horizontal scrollbar */
+}
+
+.carousel::scroll-button(right), .carousel::scroll-button(left){
+    
+    content: '→';
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.35);
+    border: none;
+    background-color: var(--primary-color);
+    font-family: consolas;
+    font-size: 3rem;
+    color: black;
+    cursor: pointer;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    padding-bottom: .1rem;
+    
+}
+.carousel::scroll-button(right):disabled, .carousel::scroll-button(left):disabled{
+    opacity: 0.2;
+    cursor: not-allowed;
+}
+
+.carousel::scroll-button(left){
+    content: '←';
+}
+
+.carousel::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+.carousel::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.fabric{
+    width: 33%; 
+    height: 370px; 
+    
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center; 
+    cursor: pointer; 
+}
+.f1{
+    background-image: url(images/fabrichand.jpg);
+}
+.f2{
+    background-image: url(images/factory.jpg);
+}
+.f3{
+    background-image: url(images/libetour.jpg);
+}
+.fabric h1{
+  margin-left: 25px;  
+    margin-top: 28px;
+    
+   font-size: 23px;
+   font-weight: bold;
+   color: white;
+  
+}
+.f1 h1{
+margin-bottom: 260px;
+}
+.f2 h1{
+margin-bottom: 230px;
+}
+.f3 h1{
+margin-bottom: 260px;
+}
+
+
+.fabric a{
+    margin-left: 25px;
+     font-weight: 400;
+    font-size: 18px;
+    color: white;
+}
+
+.lady{
+    
+    background-image: url(images/executivelady.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.sign{
+    /* height: 400px; */
+    background-image: url(images/laptophand.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.colleague{
+    
+    background-image: url(images/colleagues.jpg);
+    height: 500px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.map{
+    background-image: url(images/map.png);
+    height: 240px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.windmill{
+    
+    background-image: url(images/windmill.jpg);
+    height: 240px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.flag h1{
+    margin-top: 5px;
+}
+
+.aboutalibaba p{
+    margin-top: 8px;
+    color: rgb(78, 77, 77);
+}
+
+.aboutalibaba span{
+    font-weight: bold;
+}
+
+.clickable span{
+    cursor: pointer;
+    
+}
+.clickable span:hover{
+    text-decoration: underline;
+}
